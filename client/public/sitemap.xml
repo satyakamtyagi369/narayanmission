@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-DOMAIN.example with the live domain before launch. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN.example/</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/about-mission</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/founder</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/our-history</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/hospital-services</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/community-outreach</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/ashram-spiritual-activities</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/gallery</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/news-updates</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/contact</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/appointment-request</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/privacy-policy</loc></url>
+</urlset>
